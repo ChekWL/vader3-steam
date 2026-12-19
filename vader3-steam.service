@@ -1,0 +1,22 @@
+[Unit]
+Description=Flydigi Vader 3 as a Steam Deck controller for Steam (gyro in D-Input mode)
+Documentation=file:///usr/local/lib/vader3-steam/README.md
+
+[Service]
+ExecStart=/usr/bin/python3 -I /usr/local/lib/vader3-steam/vader3_steam.py
+Restart=on-failure
+RestartSec=2
+# Needs root only for /dev/uhid and the pad's hidraw node; nothing else.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateNetwork=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX
+LockPersonality=yes
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,32 @@
+MIT License
+
+Copyright (c) 2026 ChekW
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------------
+Third-party notices
+
+The /dev/uhid identity this program presents (the 38-byte descriptor, the
+GetAttributesValues/serial/chip-id replies and the 28de:12f0 product id) follows
+hyprpad's research and proven probe, https://github.com/AndrewGaspar/hyprpad,
+Copyright (c) 2026 Andrew Gaspar, used under the MIT License (hyprpad is dual
+licensed MIT OR Apache-2.0). hyprpad in turn documents these values from
+InputPlumber's deck-uhid target. Report layouts and scale factors follow SDL
+(zlib license, Copyright (C) 1997-2026 Sam Lantinga).

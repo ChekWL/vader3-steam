@@ -1,0 +1,7 @@
+# Hide the real Flydigi Vader 3 (D-Input mode, 04b4:2412) from programs in your session,
+# Steam included, so Steam sees only the Steam Deck controller vader3-steam creates
+# and not the same pad twice. Root services (vader3-steam, input-remapper) still read it.
+# Runs after 60-steam-input.rules and 71-cypress_semiconductor_corp-gdu.rules, which
+# grant the access, and before 73-seat-late.rules, which applies it.
+ACTION!="remove", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="04b4", ATTRS{idProduct}=="2412", TAG-="uaccess", MODE="0600"
+ACTION!="remove", SUBSYSTEM=="input", ATTRS{id/vendor}=="04b4", ATTRS{id/product}=="2412", TAG-="uaccess"
